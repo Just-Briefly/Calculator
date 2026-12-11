@@ -1,0 +1,50 @@
+body {
+    background-image: url("just-briefly-logo.png");
+    min-height: 100vh;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.box {
+    text-align: center;
+    background-color: lightgrey;
+    max-width: 400px;
+    margin: auto;
+    padding: 50px;
+    border-radius: 8px;
+    opacity: 0.9;   
+    border: 2px solid blue;
+
+
+}
+
+.number, .operator {
+    padding: 20px;
+    background-color: lightblue;
+    border-width: 1px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.operator-side {
+    cursor: pointer;
+    padding: 20px;
+    background-color: lightblue;
+    border-width: 1px;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+
+#display {
+    padding: 10px;
+    padding-left: 20px;
+    border-radius: 8px;
+    border: 1px solid blue;
+    background-color: lightblue;
+}
